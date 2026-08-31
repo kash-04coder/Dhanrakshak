@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+pydantic-settings
+bcrypt
+pyjwt
+alembic
+python-multipart
+psycopg2-binary
